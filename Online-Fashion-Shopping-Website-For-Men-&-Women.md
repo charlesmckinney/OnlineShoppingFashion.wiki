@@ -14,7 +14,7 @@ Let us get down to the have-to-have particulars appropriate here and you will wh
 
 Scarves
 
-From Lil Wayne scarves to Kanye West from Rihanna to Rocsi the scarves is showing up everywhere you go. You will get them in almost any coloration and pattern along with the choose your style video game to another level. Visit here Online Shopping for exclusive collection.
+From Lil Wayne scarves to Kanye West from Rihanna to Rocsi the scarves is showing up everywhere you go. You will get them in almost any coloration and pattern along with the choose your style video game to another level. Visit here [online shopping](https://www.jodyshop.com/) for exclusive collection.
 
 Consider folding the scarf in 50% to make a triangle shape tie it driving your neck permitting the underside V fall just past your collarbone. Fluff is somewhat for quantity.
 
@@ -24,7 +24,7 @@ The gladiator shoe has moved in the have-to-have with the summer months to the s
 
 Shiny Leggings
 
-Wanna showcase your legs this drop and remain warm? If sure you need to grab a set of shiny leggings. The thick Fashion Shopping Lycra product will keep the legs heat and also have them seeking fantastic. They come is really a myriad of colors and textures. The one thing is they're hard to find. I know where by to uncover them so see my useful resource box under for specifics.
+Wanna showcase your legs this drop and remain warm? If sure you need to grab a set of shiny leggings. The thick [fashion shopping](https://www.jodyshop.com/) Lycra product will keep the legs heat and also have them seeking fantastic. They come is really a myriad of colors and textures. The one thing is they're hard to find. I know where by to uncover them so see my useful resource box under for specifics.
 
 Neon Nail Polish
 
@@ -34,6 +34,6 @@ Leather Crop Jacket
 
 With the temps happening you're gonna need to have to keep heat. It's not necessary to substitute vogue just because it truly is a little cooler exterior. All you need can be a leather-based crop jacket. The most effective kinds fall at your waistline so you don't catch a draft. The tender leather is lightweight and comfy and will be worn effectively about any day or night outfit. Consider a Daring colored jacket on top of a reliable colored outfit! This splash of color can make you search wonderful and maintain all eyes on you!
 
-Click here: Men & Women Online Shopping
+Click here: [men & women shopping](https://www.jodyshop.com/)
 
 Jodyshop is a wholesale fashion website and marketplace. It has helped hundreds of shoppers & buyers connect to each other (sellers and buyers) by opening a truly one of a kind website.
