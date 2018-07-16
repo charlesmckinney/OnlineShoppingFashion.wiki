@@ -1,5 +1,7 @@
 Let's say you learned what the 5 things must-have for fall before this season formally passed? Really don't you should become a stage ahead of anyone else and become the envy of your friends? The goal of this article is usually to allow you to know exactly what are the essential 5 things to wear in fall this season.
 
+![Online shopping](http://articlesforwebsite.com/wp-content/uploads/2018/07/Men-Women-Online-Shopping-810x425.jpg)
+
 **Here we'll discuss the 5 must-have to kick-start the fall this year.**
 
 1.	Scarves
